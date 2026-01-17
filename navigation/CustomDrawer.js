@@ -14,8 +14,8 @@ export default function CustomDrawer(props) {
       />
 
       <DrawerItem 
-        label="Log Attendance"
-        onPress={() => props.navigation.navigate("Log Attendance")}
+        label="Daily Sales"
+        onPress={() => props.navigation.navigate("Daily Sales")}
       />
 
       <DrawerItem 
@@ -23,10 +23,6 @@ export default function CustomDrawer(props) {
         onPress={() => props.navigation.navigate("About")}
       />
 
-      <DrawerItem 
-        label="Settings"
-        onPress={() => props.navigation.navigate("About")}
-      />
 
       {/* Logout Button */}
       <DrawerItem 
